@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+venv/
+.env
+
+# Datasets (REMOVE FROM GIT)
+data/
+dataset/
+datasets/
+
+# Images / plots
+*.jpg
+*.jpeg
+*.png
+
+# Logs
+*.log
+
+# Training outputs
+logs/
+checkpoints/
+history/
